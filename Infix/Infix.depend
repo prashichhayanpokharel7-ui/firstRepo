@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1767278807 source:c:\users\hp\desktop\practical\infix\main.c
+	<stdio.h>
+	<ctype.h>
+
+1767279188 source:c:\users\hp\desktop\practical\infix\stack.c
+	<stdio.h>
+
